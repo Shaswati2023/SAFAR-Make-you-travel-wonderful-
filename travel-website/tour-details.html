@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Details - Safar</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar transparent-dark">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Safar Logo" style="height: 50px;">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#destinations" class="nav-link active">Destinations</a></li>
+                <li><a href="index.html#packages" class="nav-link">Packages</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Details Hero -->
+    <header class="hero"
+        style="height: 60vh; background-image: url('hero-bg.jpg'); align-items: flex-end; padding-bottom: 50px;"
+        id="details-hero">
+        <div class="hero-overlay"></div>
+        <div class="container" style="position: relative; z-index: 2; color: white;">
+            <div class="reveal active">
+                <span
+                    style="background: var(--primary); color: white; padding: 5px 15px; border-radius: 20px; font-weight: 600; font-size: 0.85rem; margin-bottom: 10px; display: inline-block;">BEST
+                    SELLER</span>
+                <h1 id="tour-title" style="font-size: 3.5rem; margin-bottom: 10px;">Goa Beach Paradise</h1>
+                <p id="tour-subtitle" style="font-size: 1.2rem; opacity: 0.9;">5 Days / 4 Nights | All Inclusive</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 40px;">
+
+                <!-- Main Content -->
+                <div class="tour-main">
+                    <!-- Tabs -->
+                    <div class="result-tabs"
+                        style="display: flex; gap: 15px; margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 15px;">
+                        <button class="tab-btn active" onclick="switchDetailTab('overview')"
+                            style="border: none; background: none; font-weight: 600; font-size: 1.1rem; color: var(--primary); border-bottom: 2px solid var(--primary); padding-bottom: 5px; cursor: pointer;">Overview</button>
+                        <button class="tab-btn" onclick="switchDetailTab('itinerary')"
+                            style="border: none; background: none; font-weight: 600; font-size: 1.1rem; color: var(--text-light); cursor: pointer;">Itinerary</button>
+                        <button class="tab-btn" onclick="switchDetailTab('inclusions')"
+                            style="border: none; background: none; font-weight: 600; font-size: 1.1rem; color: var(--text-light); cursor: pointer;">Inclusions</button>
+                    </div>
+
+                    <!-- Overview -->
+                    <div id="overview" class="detail-tab-pane">
+                        <h3 style="margin-bottom: 15px; color: var(--primary-dark);">About this Trip</h3>
+                        <p id="tour-desc" style="line-height: 1.8; color: var(--text-light); margin-bottom: 30px;">
+                            Experience the best of Goa's sun-kissed beaches, vibrant nightlife, and Portuguese heritage.
+                            This package serves as the perfect getaway for relaxation and fun.
+                        </p>
+
+                        <h4 style="margin-bottom: 20px;">Trip Highlights</h4>
+                        <ul id="tour-highlights-list" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+
+                    <!-- Itinerary -->
+                    <div id="itinerary" class="detail-tab-pane" style="display: none;">
+                        <div class="timeline" id="tour-timeline">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Inclusions -->
+                    <div id="inclusions" class="detail-tab-pane" style="display: none;">
+                        <ul class="check-list" style="display: flex; flex-direction: column; gap: 15px;">
+                            <li style="display: flex; gap: 10px; align-items: center;"><i class="ri-check-double-line"
+                                    style="color: green;"></i> 4 Nights Accommodation in 4-star Hotel</li>
+                            <li style="display: flex; gap: 10px; align-items: center;"><i class="ri-check-double-line"
+                                    style="color: green;"></i> Daily Breakfast & Dinner</li>
+                            <li style="display: flex; gap: 10px; align-items: center;"><i class="ri-check-double-line"
+                                    style="color: green;"></i> Airport Transfers (AC Car)</li>
+                            <li style="display: flex; gap: 10px; align-items: center;"><i class="ri-check-double-line"
+                                    style="color: green;"></i> Sightseeing tours as per itinerary</li>
+                            <li style="display: flex; gap: 10px; align-items: center; opacity: 0.6;"><i
+                                    class="ri-close-line" style="color: red;"></i> Airfare / Train fare</li>
+                            <li style="display: flex; gap: 10px; align-items: center; opacity: 0.6;"><i
+                                    class="ri-close-line" style="color: red;"></i> Personal Expenses</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Sidebar Booking -->
+                <div class="tour-sidebar">
+                    <div
+                        style="background: white; padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md); position: sticky; top: 100px;">
+                        <div style="margin-bottom: 20px;">
+                            <span style="font-size: 0.9rem; color: var(--text-light);">Starting from</span>
+                            <div style="display: flex; align-items: baseline; gap: 5px;">
+                                <h2 id="tour-price" style="color: var(--primary-dark); font-size: 2rem;">₹15,000</h2>
+                                <span style="color: var(--text-light);">/ person</span>
+                            </div>
+                        </div>
+
+                        <form action="booking.html">
+                            <div class="form-group">
+                                <label>Travel Date</label>
+                                <input type="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Guests</label>
+                                <input type="number" min="1" value="2" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary"
+                                style="width: 100%; justify-content: center; padding: 15px;">Proceed to Book</button>
+                        </form>
+
+                        <div style="margin-top: 20px; text-align: center; color: var(--text-light); font-size: 0.9rem;">
+                            <p><i class="ri-customer-service-2-line"></i> 24/7 Support Available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center" style="color: #ccc;">
+            <p>&copy; 2025 Safar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // --- Page Specific JS ---
+
+        // Tab Switcher
+        function switchDetailTab(tabId) {
+            document.querySelectorAll('.detail-tab-pane').forEach(el => el.style.display = 'none');
+            document.getElementById(tabId).style.display = 'block';
+
+            // Update Active State (Simple Implementation)
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.style.color = '#6c757d';
+                btn.style.borderBottom = 'none';
+            });
+            event.target.style.color = '#00B4D8';
+            event.target.style.borderBottom = '2px solid #00B4D8';
+        }
+
+        // Data Logic
+        const tourData = {
+            'goa': {
+                title: "Goa Beach Paradise",
+                subtitle: "5 Days / 4 Nights | All Inclusive",
+                desc: "Experience the best of Goa's sun-kissed beaches, vibrant nightlife, and Portuguese heritage. The perfect mix of relaxation and adventure.",
+                price: "₹18,500",
+                image: "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200",
+                highlights: [
+                    "North Goa Beach Hopping",
+                    "Mandovi River Cruise",
+                    "Dudhsagar Waterfalls Trek",
+                    "Old Goa Church Visit"
+                ],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival & Leisure", desc: "Arrive at Goa airport, transfer to hotel. Evening at Calangute Beach." },
+                    { day: "Day 2", title: "North Goa Sightseeing", desc: "Visit Fort Aguada, Baga Beach, and Anjuna Flea Market." },
+                    { day: "Day 3", title: "South Goa Heritage", desc: "Explore Old Goa Churches, Mangueshi Temple, and Miramar Beach." },
+                    { day: "Day 4", title: "Waterfall & Spice Plantation", desc: "Day trip to Dudhsagar Waterfalls followed by a spice plantation tour." },
+                    { day: "Day 5", title: "Departure", desc: "Check out and transfer to airport with sweet memories." }
+                ]
+            },
+            'jaipur': {
+                title: "Jaipur Royal Heritage",
+                subtitle: "3 Days / 2 Nights | Heritage Special",
+                desc: "Immerse yourself in the royal grandeur of the Pink City. Explore majestic forts, palaces, and vibrant bazaars.",
+                price: "₹12,999",
+                image: "https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1200",
+                highlights: [
+                    "Amber Fort Elephant Ride",
+                    "Hawa Mahal Photo Stop",
+                    "City Palace Private Tour",
+                    "Chokhi Dhani Cultural Dinner"
+                ],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival in Jaipur", desc: "Check-in at heritage hotel. Evening visit to Birla Mandir." },
+                    { day: "Day 2", title: "Forts & Palaces", desc: "Full day tour of Amber Fort, Jaigarh, and Nahargarh Forts." },
+                    { day: "Day 3", title: "City Tour", desc: "Visit City Palace, Jantar Mantar, and Hawa Mahal. Departure." }
+                ]
+            },
+            'kerala': {
+                title: "Kerala Backwaters",
+                subtitle: "6 Days / 5 Nights | Nature & Relax",
+                desc: "Discover God's Own Country. Glide through serene backwaters in a houseboat, visit tea gardens, and enjoy Ayurvedic massages.",
+                price: "₹24,500",
+                image: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1200",
+                highlights: [
+                    "Alleppey Houseboat Stay",
+                    "Munnar Tea Gardens",
+                    "Periyar Wildlife Sanctuary",
+                    "Kathakali Dance Show"
+                ],
+                itinerary: [
+                    { day: "Day 1", title: "Arrival Cochin - Munnar", desc: "Drive to Munnar, enjoying waterfalls en route." },
+                    { day: "Day 2", title: "Munnar Sightseeing", desc: "Visit Tea Museum, Mattupetty Dam, and Eravikulam National Park." },
+                    { day: "Day 3", title: "Thekkady Wildlife", desc: "Drive to Thekkady. Boat ride in Periyar Lake to spot elephants." },
+                    { day: "Day 4", title: "Alleppey Houseboat", desc: "Check into a luxury houseboat. Cruise through backwaters." },
+                    { day: "Day 5", title: "Departure", desc: "Transfer to Cochin Airport." }
+                ]
+            }
+        };
+
+        // Initialize based on URL
+        const urlParams = new URLSearchParams(window.location.search);
+        let tourId = urlParams.get('id');
+        if (!tourId) tourId = 'goa'; // Default
+
+        // Lowercase normalization just in case
+        tourId = tourId.toLowerCase();
+
+        const data = tourData[tourId] || tourData['goa'];
+
+        if (data) {
+            document.getElementById('tour-title').innerText = data.title;
+            document.getElementById('tour-subtitle').innerText = data.subtitle;
+            document.getElementById('details-hero').style.backgroundImage = `url('${data.image}')`;
+            document.getElementById('tour-desc').innerText = data.desc;
+            document.getElementById('tour-price').innerText = data.price;
+
+            const hlList = document.getElementById('tour-highlights-list');
+            hlList.innerHTML = data.highlights.map(h => `<li style="display:flex; gap:10px; align-items:center;"><i class="ri-checkbox-circle-fill" style="color:var(--primary)"></i> ${h}</li>`).join('');
+
+            const timeline = document.getElementById('tour-timeline');
+            timeline.innerHTML = data.itinerary.map(day => `
+                <div class="timeline-item" style="display:flex; gap:20px; margin-bottom:20px;">
+                    <div style="min-width:80px; font-weight:700; color:var(--primary);">${day.day}</div>
+                    <div style="padding-left:20px; border-left:2px solid #eee;">
+                        <h4 style="margin-bottom:5px;">${day.title}</h4>
+                        <p style="color:var(--text-light); font-size:0.9rem;">${day.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safar - Login</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-body">
+
+    <!-- Navbar (Simplified) -->
+    <nav class="navbar" style="position:absolute; background:transparent; box-shadow:none;">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Safar Logo" style="height: 50px;">
+            </a>
+            <a href="index.html" class="btn_text" style="color:white; font-weight:600;"><i
+                    class="ri-arrow-left-line"></i> Back to Home</a>
+        </div>
+    </nav>
+
+    <!-- Login Card -->
+    <div class="login-card">
+        <h2>Welcome Back</h2>
+        <p>Login to your account to continue</p>
+
+        <form class="auth-form" onsubmit="event.preventDefault(); window.location.href='index.html';">
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="name@example.com" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+
+            <div class="auth-actions">
+                <label style="display:flex; align-items:center; gap:5px; cursor:pointer; margin:0;">
+                    <input type="checkbox" style="width:auto; margin:0;"> Remember me
+                </label>
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Login</button>
+        </form>
+
+        <div class="divider">
+            <span>OR CONTINUE WITH</span>
+        </div>
+
+        <div class="social-login">
+            <div class="social-btn"><i class="ri-google-fill" style="color:#DB4437;"></i></div>
+            <div class="social-btn"><i class="ri-facebook-circle-fill" style="color:#4267B2;"></i></div>
+            <div class="social-btn"><i class="ri-apple-fill" style="color:black;"></i></div>
+        </div>
+
+        <div class="auth-footer">
+            Don't have an account? <a href="#">Sign Up</a>
+        </div>
+    </div>
+
+</body>
+
+</html>

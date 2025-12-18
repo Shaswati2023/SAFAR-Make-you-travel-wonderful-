@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Safar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Safar Logo" style="height: 50px;">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="index.html#packages" class="nav-link">Packages</a></li>
+                <li><a href="index.html#offers" class="nav-link">Offers</a></li>
+                <li><a href="index.html#blogs" class="nav-link">Blogs</a></li>
+                <li><a href="wishlist.html" class="nav-link">Favorites</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                <li><a href="dashboard.html" class="nav-link">My Trips</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle"><i class="ri-moon-line"></i></button>
+                <a href="login.html" class="btn btn-outline" style="padding: 8px 20px;">Login</a>
+                <a href="booking.html" class="btn btn-primary" style="padding: 8px 20px;">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="section-padding" style="padding-top: 100px;">
+        <div class="container">
+
+            <div class="contact-grid">
+
+                <!-- Contact Info & Form -->
+                <div>
+                    <h2>Get in Touch</h2>
+                    <p style="margin-bottom: 30px; color: #555;">Have a query? Fill out the form or visit us at our
+                        office.</p>
+
+                    <div style="margin-bottom: 30px;">
+                        <p><strong>📍 Address:</strong> DLF cyber city,patia, Bhubaneswar, Odisha</p>
+                        <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+                        <p><strong>✉️ Email:</strong> safar@gmail.com</p>
+                    </div>
+
+                    <form class="booking-form-container" style="box-shadow: none; padding: 0; margin: 0;">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Map -->
+                <div>
+                    <iframe
+                        src="https://maps.google.com/maps?q=DLF%20Cyber%20City%2C%20Patia%2C%20Bhubaneswar%2C%20Odisha&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        width="100%" height="100%" style="border:0; border-radius: 15px; min-height: 400px;"
+                        allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

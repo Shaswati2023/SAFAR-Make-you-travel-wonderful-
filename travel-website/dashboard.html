@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Safar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Safar Logo" style="height: 50px;">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="index.html#packages" class="nav-link">Packages</a></li>
+                <li><a href="index.html#offers" class="nav-link">Offers</a></li>
+                <li><a href="index.html#blogs" class="nav-link">Blogs</a></li>
+                <li><a href="wishlist.html" class="nav-link">Favorites</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="dashboard.html" class="nav-link active">My Trips</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle"><i class="ri-moon-line"></i></button>
+                <a href="login.html" class="btn btn-outline" style="padding: 8px 20px;">Login</a>
+                <a href="booking.html" class="btn btn-primary" style="padding: 8px 20px;">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <div class="section-padding" style="padding-top: 100px;">
+        <div class="container">
+
+            <div class="dashboard-grid">
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div
+                        style="text-align: center; padding-bottom: 20px; border-bottom: 1px solid #eee; margin-bottom: 20px;">
+                        <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Profile"
+                            style="width: 80px; height: 80px; border-radius: 50%; margin: 0 auto 10px;">
+                        <h3>Amit Patel</h3>
+                        <p style="color: #777; font-size: 0.9rem;">Traveler</p>
+                    </div>
+                    <ul class="sidebar-menu">
+                        <li><a href="#" class="active">Upcoming Trips</a></li>
+                        <li><a href="#">Past Bookings</a></li>
+                        <li><a href="#">My Wishlist</a></li>
+                        <li><a href="#">Profile Settings</a></li>
+                        <li><a href="#" style="color: red;">Logout</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Main Content -->
+                <main>
+                    <h2 style="margin-bottom: 20px;">Upcoming Trips</h2>
+
+                    <!-- Trip Card 1 -->
+                    <div class="card" style="display: flex; flex-wrap: wrap; margin-bottom: 20px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Trip" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="flex: 2; padding: 25px;">
+                            <span
+                                style="background: #e6f7ff; color: #007bff; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; font-weight: 600;">CONFIRMED</span>
+                            <h3 style="margin: 10px 0;">Taj Mahal Weekend Gateway</h3>
+                            <p style="color: #555; margin-bottom: 15px;">📅 15th Aug 2025 - 17th Aug 2025</p>
+                            <p><strong>Travelers:</strong> 2 Adults</p>
+                            <br>
+                            <button class="btn btn-outline" style="padding: 8px 16px; font-size: 0.9rem;">View
+                                Ticket</button>
+                            <button class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Manage
+                                Booking</button>
+                        </div>
+                    </div>
+
+                    <h2 style="margin: 40px 0 20px;">Past Bookings</h2>
+
+                    <!-- Trip Card 2 -->
+                    <div class="card" style="display: flex; flex-wrap: wrap; opacity: 0.8;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <img src="https://images.unsplash.com/photo-1626621341120-20d74133d5b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                                alt="Trip" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="flex: 2; padding: 25px;">
+                            <span
+                                style="background: #eee; color: #555; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; font-weight: 600;">COMPLETED</span>
+                            <h3 style="margin: 10px 0;">Kerala Houseboat Special</h3>
+                            <p style="color: #555; margin-bottom: 15px;">📅 10th Jan 2024 - 15th Jan 2024</p>
+                            <button class="btn btn-outline" style="padding: 8px 16px; font-size: 0.9rem;">Write a
+                                Review</button>
+                        </div>
+                    </div>
+
+                </main>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

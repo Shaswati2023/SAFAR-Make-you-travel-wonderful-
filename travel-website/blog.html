@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Blog - Safar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Safar Logo" style="height: 50px;">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="blog.html" class="nav-link active">Travel Blog</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="dashboard.html" class="nav-link">My Trips</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle">🌙</button>
+                <div class="hamburger">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="section-padding" style="padding-top: 120px; text-align: center; background: var(--light);">
+        <div class="container">
+            <h1>Travel Inspiration</h1>
+            <p>Tips, guides, and stories from the road.</p>
+        </div>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="section-padding">
+        <div class="container">
+            <div class="destination-grid">
+
+                <!-- Blog 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span style="color: var(--primary); font-size: 0.8rem; font-weight: 700;">TIPS & TRICKS</span>
+                        <h3 class="card-title">10 Smart Travel Hacks for 2025</h3>
+                        <p class="card-text">From packing light to finding the cheapest flights, here are our top tips.
+                        </p>
+                        <a href="#" style="color: var(--accent); font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span style="color: var(--primary); font-size: 0.8rem; font-weight: 700;">DESTINATIONS</span>
+                        <h3 class="card-title">Hidden Beaches in India</h3>
+                        <p class="card-text">Escape the crowd and discover these serene, untouched beaches.</p>
+                        <a href="#" style="color: var(--accent); font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1540206395-688085723adb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Blog" class="card-img">
+                    <div class="card-body">
+                        <span style="color: var(--primary); font-size: 0.8rem; font-weight: 700;">FOOD</span>
+                        <h3 class="card-title">A Foodie’s Guide to Rajasthan</h3>
+                        <p class="card-text">Dal Baati Churma to Ghevar - a culinary journey through the desert state.
+                        </p>
+                        <a href="#" style="color: var(--accent); font-weight: 600;">Read More →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
